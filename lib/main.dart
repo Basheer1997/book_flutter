@@ -28,8 +28,8 @@ class MyApp extends StatelessWidget {
         primarySwatch: Colors.blue,
         useMaterial3: true,
       ),
-      home: const HomeShell(),
-      // home: const LoginScreen(), // الشاشة الابتدائية للتطبيق
+      // home: const HomeShell(),
+      home: const LoginScreen(), // الشاشة الابتدائية للتطبيق
     );
   }
 }

@@ -8,7 +8,7 @@ class AuthProvider with ChangeNotifier {
   
   // قم بتغيير الـ IP حسب عنوان السيرفر لديك 
   // (ملاحظة: إذا كنت تستخدم محاكي أندرويد الافتراضي، استخدم 10.0.2.2 بدلاً من localhost)
-  final String _baseUrl = 'http://127.0.0.1:8000/api'; 
+  final String _baseUrl = 'http://192.168.1.100:8000/api'; 
 
   String? _token;
   bool _isLoading = false;

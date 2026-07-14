@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 class PaymentService {
   // الرابط الأساسي للـ API (قم بتغييره لرابط السيرفر الخاص بك)
-  final String baseUrl = 'https://127.0.0.1:8000/api';
+  final String baseUrl = 'https://192.168.1.100:8000/api';
 
   /// 1. دالة إنشاء طلب دفع لشراء كتاب (Create Payment Intent)
   /// ترسل معرف الكتاب للسيرفر وتستقبل رابط الدفع أو بيانات العملية

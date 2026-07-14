@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 
 class AuthService {
   // ضع هنا رابط الـ API الأساسي الخاص بمشروعك لاحقاً
-  final String baseUrl = 'https://127.0.0.1:8000/api'; 
+  final String baseUrl = 'https://192.168.1.100:8000/api'; 
 
   // دالة تسجيل الدخول
   Future<bool> login(String email, String password) async {

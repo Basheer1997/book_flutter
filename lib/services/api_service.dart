@@ -3,7 +3,7 @@ import 'package:http/http.dart' as http;
 import '../models/book.dart'; // 💡 تأكد من صحة مسار الموديل هنا
 
 class ApiService {
-  static const String baseUrl = "http://127.0.0.1:8000/api";
+  static const String baseUrl = "http://192.168.1.100:8000/api";
 
   // تحسين دالة جلب كل الكتب لتعيد قائمة من كائنات Book بدلاً من dynamic
   static Future<List<Book>> getBooks() async {
